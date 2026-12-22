@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3227-vowels-game-in-a-string](https://github.com/anshulmaletha/LEETCODE/tree/master/3227-vowels-game-in-a-string) |
 | [3271-hash-divided-string](https://github.com/anshulmaletha/LEETCODE/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshulmaletha/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshulmaletha/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshulmaletha/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/anshulmaletha/LEETCODE/tree/master/3612-process-string-with-special-operations-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshulmaletha/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/anshulmaletha/LEETCODE/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/anshulmaletha/LEETCODE/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/anshulmaletha/LEETCODE/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshulmaletha/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anshulmaletha/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/anshulmaletha/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anshulmaletha/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/anshulmaletha/LEETCODE/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshulmaletha/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/anshulmaletha/LEETCODE/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3941-password-strength](https://github.com/anshulmaletha/LEETCODE/tree/master/3941-password-strength) |
 ## Binary Search
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/anshulmaletha/LEETCODE/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2974-minimum-number-game](https://github.com/anshulmaletha/LEETCODE/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/anshulmaletha/LEETCODE/tree/master/3024-type-of-triangle) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshulmaletha/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anshulmaletha/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Polygons
 |  |
@@ -386,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/anshulmaletha/LEETCODE/tree/master/0819-most-common-word) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/anshulmaletha/LEETCODE/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/anshulmaletha/LEETCODE/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshulmaletha/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3978-unique-middle-element](https://github.com/anshulmaletha/LEETCODE/tree/master/3978-unique-middle-element) |
 ## Divide and Conquer
 |  |
