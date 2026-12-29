@@ -476,4 +476,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/anshulmaletha/LEETCODE/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/anshulmaletha/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
+## Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/anshulmaletha/LEETCODE/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/anshulmaletha/LEETCODE/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/anshulmaletha/LEETCODE/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
