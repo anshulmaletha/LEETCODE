@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/anshulmaletha/LEETCODE/tree/master/2810-faulty-keyboard) |
 | [2942-find-words-containing-character](https://github.com/anshulmaletha/LEETCODE/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/anshulmaletha/LEETCODE/tree/master/3019-number-of-changing-keys) |
+| [3110-score-of-a-string](https://github.com/anshulmaletha/LEETCODE/tree/master/3110-score-of-a-string) |
 | [3227-vowels-game-in-a-string](https://github.com/anshulmaletha/LEETCODE/tree/master/3227-vowels-game-in-a-string) |
 | [3271-hash-divided-string](https://github.com/anshulmaletha/LEETCODE/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshulmaletha/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
